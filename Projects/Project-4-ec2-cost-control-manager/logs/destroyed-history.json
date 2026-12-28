@@ -1,0 +1,17 @@
+[
+  {
+    "environment": "demo",
+    "instance_id": "i-0b04d8ccc2eeb3c55",
+    "current_state": "destroyed",
+    "schedule": "office-hours",
+    "start_at": "09:00",
+    "stop_at": "17:00",
+    "timezone": "Asia/Karachi",
+    "expires_at": "2026-12-28T13:00:30+05:00",
+    "auto_destroy": "true",
+    "destroy_approved": "true",
+    "owner": "mominaasim-dev",
+    "last_action_result": "Destroyed via Terraform workspace demo",
+    "last_refresh": "2026-12-28T08:08:14Z"
+  }
+]
