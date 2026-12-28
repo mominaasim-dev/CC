@@ -2,12 +2,48 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Project 4 – EC2 Lifecycle Dashboard</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header><h1>EC2 Lifecycle Dashboard</h1></header>
-  <main id="app">Loading…</main>
+  <header>
+    <h1>EC2 Lifecycle Dashboard</h1>
+    <div id="clock">
+      <span id="current-time">--:--:--</span>
+      <span id="current-tz">Asia/Karachi</span>
+    </div>
+  </header>
+  <main>
+    <div id="meta">
+      Last refresh: <span id="last-refresh">—</span> ·
+      Auto-refresh every 30s · Countdowns update every 1s
+    </div>
+    <table id="env-table">
+      <thead>
+        <tr>
+          <th>Environment</th>
+          <th>Instance ID</th>
+          <th>State</th>
+          <th>Schedule</th>
+          <th>Start / Stop</th>
+          <th>Next Action</th>
+          <th>Scheduled Time</th>
+          <th>Countdown</th>
+          <th>Expires At</th>
+          <th>Destruction</th>
+          <th>Last Result</th>
+        </tr>
+      </thead>
+      <tbody id="env-body">
+        <tr><td colspan="11">Loading…</td></tr>
+      </tbody>
+    </table>
+    <section id="history-section">
+      <h2>Destroyed History</h2>
+      <ul id="history-list"><li>—</li></ul>
+    </section>
+  </main>
   <script src="app.js"></script>
 </body>
 </html>
