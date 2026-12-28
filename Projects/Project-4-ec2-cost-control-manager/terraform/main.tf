@@ -4,8 +4,8 @@ locals {
       vpc_cidr         = "10.10.0.0/16"
       subnet_cidr      = "10.10.1.0/24"
       az               = "ap-southeast-1a"
-      start_at         = "08:00"
-      stop_at          = "18:00"
+      start_at         = "12:54"
+      stop_at          = "12:51"
       expires_at       = "2026-12-31T23:59:59+05:00"
       auto_destroy     = false
       destroy_approved = false
@@ -26,9 +26,9 @@ locals {
       az               = "ap-southeast-1a"
       start_at         = "09:00"
       stop_at          = "17:00"
-      expires_at       = "2026-12-31T23:59:59+05:00"
+      expires_at       = "2026-12-28T13:00:30+05:00"
       auto_destroy     = true
-      destroy_approved = false
+      destroy_approved = true
     }
   }
 
