@@ -1,0 +1,11 @@
+output "environment" { value = terraform.workspace }
+output "workspace" { value = terraform.workspace }
+output "instance_id" { value = module.instances.instance_id }
+output "public_ip" { value = module.instances.public_ip }
+output "schedule" { value = local.schedule }
+output "start_at" { value = local.cfg.start_at }
+output "stop_at" { value = local.cfg.stop_at }
+output "timezone" { value = local.timezone }
+output "expires_at" { value = local.cfg.expires_at }
+output "auto_destroy" { value = local.cfg.auto_destroy }
+output "destroy_approved" { value = local.cfg.destroy_approved }

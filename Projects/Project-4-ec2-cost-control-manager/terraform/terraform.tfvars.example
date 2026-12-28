@@ -1,0 +1,2 @@
+# Copy to terraform.tfvars locally (gitignored) and fill real values if needed.
+aws_region = "us-east-1"
